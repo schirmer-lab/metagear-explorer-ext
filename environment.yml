@@ -1,0 +1,11 @@
+name: metagear-explorer-ext
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - requests
+  - urllib3
+  - click
+  - matplotlib
+  - numpy
+  - pip

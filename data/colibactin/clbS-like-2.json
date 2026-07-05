@@ -1,0 +1,221 @@
+{
+  "sequence_name": "clbS-like-2",
+  "search_type": "blastp",
+  "timestamp": "2026-03-12T22:19:47.291299",
+  "session_id": "4eecb523-ca57-4a7d-bb34-a7baba0261e8",
+  "status": "Success",
+  "filters_used": {
+    "eValue": "0.01",
+    "identityPercent": "95",
+    "bitscore": "0.0",
+    "coverage": "90"
+  },
+  "search": {
+    "id": "85fde325-6329-4f38-95bc-286882c2908b",
+    "type": "blastp",
+    "status": "done",
+    "errorMessage": null,
+    "links": [
+      "blast_e_value_histogram",
+      "blast_bit_score_histogram",
+      "blast_cov_histogram",
+      "blast_pct_id_histogram"
+    ],
+    "MCGCsCount": 1,
+    "MCPCsCount": 437,
+    "filters": {
+      "eValue": "0.01",
+      "identityPercent": "95.0",
+      "bitscore": "0.0",
+      "coverage": "90.0"
+    }
+  },
+  "matches": {
+    "id": "85fde325-6329-4f38-95bc-286882c2908b",
+    "type": "blastp",
+    "status": "done",
+    "totalMatchedRows": 0,
+    "matchedMcgcIds": [],
+    "matchedMcpcIds": [],
+    "matchedDomains": [],
+    "prevalenceMode": "sample_prevalence_min_rpkm",
+    "mcgcEntries": [],
+    "mcpcEntries": []
+  },
+  "evidence_summary": {
+    "searchId": "85fde325-6329-4f38-95bc-286882c2908b",
+    "status": "ok",
+    "prevalencePct": {
+      "healthy": 0.0,
+      "ibd": 0.0,
+      "crc": 0.0
+    },
+    "cohortEffect": {
+      "ibd": {
+        "nCohorts": 0,
+        "nPositive": 0,
+        "nNegative": 0,
+        "medianLog10FC": 0.0,
+        "medianLog10P": 0.0
+      },
+      "crc": {
+        "nCohorts": 0,
+        "nPositive": 0,
+        "nNegative": 0,
+        "medianLog10FC": 0.0,
+        "medianLog10P": 0.0
+      }
+    },
+    "taxonomyShift": {
+      "ecoliSharePct": {
+        "global": 0.0,
+        "ibd": 0.0,
+        "crc": 0.0
+      },
+      "topLeavesGlobal": [
+        {
+          "name": "unknown taxnomy",
+          "pct": 100.0
+        }
+      ],
+      "topLeavesIbd": [
+        {
+          "name": "unknown taxnomy",
+          "pct": 100.0
+        }
+      ],
+      "topLeavesCrc": [
+        {
+          "name": "unknown taxnomy",
+          "pct": 100.0
+        }
+      ]
+    },
+    "quality": {
+      "matchedMcgcCount": 759,
+      "matchedMcpcCount": 437,
+      "prevalenceMode": "sample_prevalence_min_rpkm",
+      "minRpkm": 1.0
+    }
+  },
+  "families": {},
+  "extraction": {
+    "searchId": "85fde325-6329-4f38-95bc-286882c2908b",
+    "status": "done",
+    "errorMessage": null,
+    "filters": {
+      "eValue": "0.01",
+      "identityPercent": "95.0",
+      "bitscore": "0.0",
+      "coverage": "90.0"
+    },
+    "results": {
+      "N_cohort": 0,
+      "N_Healthy_cohort": 0,
+      "N_IBD_cohort": 0,
+      "N_CRC_cohort": 0,
+      "N_Healthy_sample": 0.0,
+      "N_IBD_sample": 0.0,
+      "N_CRC_sample": 0.0,
+      "prec_sample": 0.0,
+      "prec_Healthy_sample": 0.0,
+      "prec_IBD_sample": 0.0,
+      "prec_CRC_sample": 0.0,
+      "taxonomy": [],
+      "domain_annotation": [
+        "unknown_domain#unknown_domian"
+      ],
+      "TaxonomySankey": {
+        "nodes": [
+          {
+            "name": "unknown bacteria"
+          },
+          {
+            "name": "unknown taxnomy"
+          }
+        ],
+        "links": [
+          {
+            "source": 0.0,
+            "target": 1.0,
+            "value": 100.0
+          }
+        ]
+      }
+    }
+  },
+  "details": {
+    "IBD": {
+      "searchId": "85fde325-6329-4f38-95bc-286882c2908b",
+      "prec_data": [
+        {
+          "disease": "control",
+          "value": 0.0
+        },
+        {
+          "disease": "CD",
+          "value": 0.0
+        },
+        {
+          "disease": "UC",
+          "value": 0.0
+        }
+      ],
+      "barplot_data": [],
+      "stack_barplot_data": [],
+      "scatter_plot_data": [],
+      "taxonomy": [],
+      "TaxonomySankey": {
+        "nodes": [
+          {
+            "name": "unknown bacteria"
+          },
+          {
+            "name": "unknown taxnomy"
+          }
+        ],
+        "links": [
+          {
+            "source": 0.0,
+            "target": 1.0,
+            "value": 100.0
+          }
+        ]
+      }
+    },
+    "CRC": {
+      "searchId": "85fde325-6329-4f38-95bc-286882c2908b",
+      "prec_data": [
+        {
+          "disease": "control",
+          "value": 0.0
+        },
+        {
+          "disease": "CRC",
+          "value": 0.0
+        }
+      ],
+      "barplot_data": [],
+      "stack_barplot_data": [],
+      "scatter_plot_data": [],
+      "taxonomy": [],
+      "TaxonomySankey": {
+        "nodes": [
+          {
+            "name": "unknown bacteria"
+          },
+          {
+            "name": "unknown taxnomy"
+          }
+        ],
+        "links": [
+          {
+            "source": 0.0,
+            "target": 1.0,
+            "value": 100.0
+          }
+        ]
+      }
+    }
+  }
+}

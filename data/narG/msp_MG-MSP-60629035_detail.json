@@ -1,0 +1,55 @@
+{
+  "status": "ok",
+  "accession": "MG-MSP-60629035",
+  "cohort": "IBD_Elinav_2022",
+  "diseaseGroup": "IBD",
+  "study": {
+    "citation": "Federici et al., 2022",
+    "title": "Targeted suppression of human IBD-associated gut microbiota commensals by phage consortia for treatment of intestinal inflammation",
+    "journal": "Cell",
+    "year": 2022,
+    "pmid": "35931020"
+  },
+  "gtdbTaxonomy": "Unclassified Bacteria",
+  "metaphlanSpecies": "Escherichia_coli",
+  "metaphlanR2": 0.9209,
+  "consensusTaxonomy": "Bacteria|Pseudomonadati|Pseudomonadota|Gammaproteobacteria|Enterobacterales|Enterobacteriaceae|Escherichia|Escherichia coli",
+  "geneBreakdown": {
+    "core": 3856,
+    "accessory": 17972,
+    "singleton": 0,
+    "total": 21828
+  },
+  "diseasePrevalence": [
+    {
+      "diseaseBucket": "Healthy",
+      "sampleCount": 229,
+      "detectedCount": 46,
+      "prevalencePct": 20.09
+    },
+    {
+      "diseaseBucket": "IBD",
+      "sampleCount": 308,
+      "detectedCount": 162,
+      "prevalencePct": 52.6
+    }
+  ],
+  "enrichment": {
+    "ibd": {
+      "enriched": 21400,
+      "depleted": 22,
+      "neutral": 151,
+      "enrichedHc": 17426,
+      "depletedHc": 4,
+      "total": 21573
+    },
+    "crc": {
+      "enriched": 4156,
+      "depleted": 824,
+      "neutral": 2994,
+      "enrichedHc": 373,
+      "depletedHc": 327,
+      "total": 7974
+    }
+  }
+}

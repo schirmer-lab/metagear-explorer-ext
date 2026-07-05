@@ -1,0 +1,17 @@
+# Regenerated run artefacts (re-created by the scripts; never committed)
+output/
+
+# Local scratch / dev work (not part of the public release)
+.scratch/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Misc
+.DS_Store
+*.log
+.env
+.venv/
+venv/

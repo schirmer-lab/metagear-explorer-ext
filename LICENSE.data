@@ -1,0 +1,16 @@
+Data and figure files in this repository — including the API response files
+(*.json), the derived tabular data (*.csv), and the rendered figures (*.png) —
+are licensed under the Creative Commons Attribution 4.0 International License
+(CC-BY-4.0).
+
+You are free to share and adapt this material for any purpose, provided you give
+appropriate credit by citing the MetaGEAR Explorer manuscript and this
+repository (see CITATION.cff).
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Note: source data for the 24 metagenomic cohorts originate from their respective
+published studies (see the manuscript's Supplementary Table 1); the underlying
+gene/protein/MSP catalogs are distributed through the accompanying catalog study.
+The CC-BY-4.0 license here applies to the API-derived response files, summary
+tables, and figures produced in this work.

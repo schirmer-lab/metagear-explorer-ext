@@ -1,0 +1,1473 @@
+{
+  "sequence_name": "clbS-2",
+  "search_type": "blastp",
+  "timestamp": "2026-03-12T22:18:45.029105",
+  "session_id": "16b19e2e-f2cb-4f27-b72b-a52b3116bdde",
+  "status": "Success",
+  "filters_used": {
+    "eValue": "0.01",
+    "identityPercent": "95",
+    "bitscore": "0.0",
+    "coverage": "90"
+  },
+  "search": {
+    "id": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+    "type": "blastp",
+    "status": "done",
+    "errorMessage": null,
+    "links": [
+      "blast_e_value_histogram",
+      "blast_bit_score_histogram",
+      "blast_cov_histogram",
+      "blast_pct_id_histogram"
+    ],
+    "MCGCsCount": 2,
+    "MCPCsCount": 1,
+    "filters": {
+      "eValue": "0.01",
+      "identityPercent": "95.0",
+      "bitscore": "0.0",
+      "coverage": "90.0"
+    }
+  },
+  "matches": {
+    "id": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+    "type": "blastp",
+    "status": "done",
+    "totalMatchedRows": 1,
+    "matchedMcgcIds": [
+      "MGX.MCGC.v2.WxQizbddOWBL",
+      "MGX.MCGC.v2.G71ElNH454w6"
+    ],
+    "matchedMcpcIds": [
+      "MGX.MCPC.v2.nh3SSp6xjgLx"
+    ],
+    "matchedDomains": [],
+    "prevalenceMode": "sample_prevalence_min_rpkm",
+    "mcgcEntries": [
+      {
+        "representativeId": "MGX.MCGC.v2.WxQizbddOWBL",
+        "familyType": "MCGC",
+        "matchedMcgcCount": 1,
+        "totalMatchedPrevalencePct": 3.67,
+        "healthyMatchedPrevalencePct": 1.83,
+        "ibdMatchedPrevalencePct": 6.21,
+        "crcMatchedPrevalencePct": 7.62,
+        "healthyMatchedCount": 105,
+        "ibdMatchedCount": 148,
+        "crcMatchedCount": 48,
+        "cohortCount": 18,
+        "cohortHints": [
+          "CRC_HanniganGD_2017",
+          "CRC_LiuNN_2020",
+          "CRC_ThomasAM_2022",
+          "CRC_YachidaS_2019",
+          "CRC_YangY_2021",
+          "CRC_YuJ_2015",
+          "Healthy_500FG",
+          "Healthy_HansenLBS_2018",
+          "Healthy_LifeLinesDEEP",
+          "Healthy_MehtaRS_2018",
+          "Healthy_PREDICT1_2021",
+          "IBD_Elinav_2022",
+          "IBD_HMP2",
+          "IBD_HallAB_2017",
+          "IBD_HeQ_2017",
+          "IBD_IjazUZ_2017",
+          "IBD_LewisJD_2015",
+          "IBD_PROTECT_2022"
+        ],
+        "domainHints": [],
+        "mspSupported": true,
+        "ibdEnrichment": null,
+        "crcEnrichment": null
+      },
+      {
+        "representativeId": "MGX.MCGC.v2.G71ElNH454w6",
+        "familyType": "MCGC",
+        "matchedMcgcCount": 1,
+        "totalMatchedPrevalencePct": 0.01,
+        "healthyMatchedPrevalencePct": 0.02,
+        "ibdMatchedPrevalencePct": 0.0,
+        "crcMatchedPrevalencePct": 0.0,
+        "healthyMatchedCount": 1,
+        "ibdMatchedCount": 0,
+        "crcMatchedCount": 0,
+        "cohortCount": 1,
+        "cohortHints": [
+          "Healthy_PasolliE_2019"
+        ],
+        "domainHints": [],
+        "mspSupported": false,
+        "ibdEnrichment": null,
+        "crcEnrichment": null
+      }
+    ],
+    "mcpcEntries": [
+      {
+        "representativeId": "MGX.MCPC.v2.nh3SSp6xjgLx",
+        "familyType": "MCPC",
+        "matchedMcgcCount": 1,
+        "totalMatchedPrevalencePct": 3.67,
+        "healthyMatchedPrevalencePct": 1.83,
+        "ibdMatchedPrevalencePct": 6.21,
+        "crcMatchedPrevalencePct": 7.62,
+        "healthyMatchedCount": 105,
+        "ibdMatchedCount": 148,
+        "crcMatchedCount": 48,
+        "cohortCount": 18,
+        "cohortHints": [
+          "CRC_HanniganGD_2017",
+          "CRC_LiuNN_2020",
+          "CRC_ThomasAM_2022",
+          "CRC_YachidaS_2019",
+          "CRC_YangY_2021",
+          "CRC_YuJ_2015",
+          "Healthy_500FG",
+          "Healthy_HansenLBS_2018",
+          "Healthy_LifeLinesDEEP",
+          "Healthy_MehtaRS_2018",
+          "Healthy_PREDICT1_2021",
+          "IBD_Elinav_2022",
+          "IBD_HMP2",
+          "IBD_HallAB_2017",
+          "IBD_HeQ_2017",
+          "IBD_IjazUZ_2017",
+          "IBD_LewisJD_2015",
+          "IBD_PROTECT_2022"
+        ],
+        "domainHints": [],
+        "mspSupported": true,
+        "ibdEnrichment": null,
+        "crcEnrichment": null
+      }
+    ]
+  },
+  "evidence_summary": {
+    "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+    "status": "ok",
+    "prevalencePct": {
+      "healthy": 1.85,
+      "ibd": 6.21,
+      "crc": 7.62
+    },
+    "cohortEffect": {
+      "ibd": {
+        "nCohorts": 6,
+        "nPositive": 2,
+        "nNegative": 0,
+        "medianLog10FC": 0.23,
+        "medianLog10P": 0.66
+      },
+      "crc": {
+        "nCohorts": 6,
+        "nPositive": 0,
+        "nNegative": 0,
+        "medianLog10FC": 0.11,
+        "medianLog10P": 0.86
+      }
+    },
+    "taxonomyShift": {
+      "ecoliSharePct": {
+        "global": 94.4,
+        "ibd": 94.4,
+        "crc": 69.9
+      },
+      "topLeavesGlobal": [
+        {
+          "name": "Escherichia coli",
+          "pct": 94.4
+        },
+        {
+          "name": "Ungrouped",
+          "pct": 5.6
+        }
+      ],
+      "topLeavesIbd": [
+        {
+          "name": "Escherichia coli",
+          "pct": 94.4
+        },
+        {
+          "name": "Ungrouped",
+          "pct": 3.5
+        }
+      ],
+      "topLeavesCrc": [
+        {
+          "name": "Escherichia coli",
+          "pct": 69.9
+        },
+        {
+          "name": "Ungrouped",
+          "pct": 30.1
+        }
+      ]
+    },
+    "quality": {
+      "matchedMcgcCount": 770,
+      "matchedMcpcCount": 448,
+      "prevalenceMode": "sample_prevalence_min_rpkm",
+      "minRpkm": 1.0
+    }
+  },
+  "families": {
+    "MGX.MCGC.v2.WxQizbddOWBL": {
+      "representativeId": "MGX.MCGC.v2.WxQizbddOWBL",
+      "familyType": "MCGC",
+      "msp_context": {
+        "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+        "status": "ok",
+        "familyType": "MCGC",
+        "representativeId": "MGX.MCGC.v2.WxQizbddOWBL",
+        "consensus": {
+          "topMspId": "msp_0003",
+          "topLineage": "GTDB: Escherichia | MetaPhlAn: Escherichia coli",
+          "topGeneCategory": "accessory"
+        },
+        "mspItems": [
+          {
+            "mspId": "msp_0003",
+            "cohort": "Healthy_PREDICT1_2021",
+            "lineage": "GTDB: Escherichia | MetaPhlAn: Escherichia coli",
+            "geneCategory": "accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 13835,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": null
+          },
+          {
+            "mspId": "msp_0003",
+            "cohort": "IBD_Elinav_2022",
+            "lineage": "GTDB: Unclassified Bacteria | MetaPhlAn: Escherichia coli",
+            "geneCategory": "accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 21828,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": {
+              "enriched": 25556,
+              "depleted": 846,
+              "neutral": 3145,
+              "enrichedHc": 17799,
+              "depletedHc": 331,
+              "total": 29547,
+              "score": 83.6
+            }
+          },
+          {
+            "mspId": "msp_001",
+            "cohort": "Healthy_MehtaRS_2018",
+            "lineage": "GTDB: Escherichia coli",
+            "geneCategory": "shared_accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 7406,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": null
+          },
+          {
+            "mspId": "msp_001",
+            "cohort": "IBD_PROTECT_2022",
+            "lineage": "GTDB: Escherichia coli",
+            "geneCategory": "accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 8107,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": null
+          },
+          {
+            "mspId": "msp_001",
+            "cohort": "CRC_YachidaS_2019",
+            "lineage": "GTDB: Escherichia | MetaPhlAn: Escherichia coli",
+            "geneCategory": "shared_accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 12456,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": {
+              "enriched": 12484,
+              "depleted": 668,
+              "neutral": 7646,
+              "enrichedHc": 2874,
+              "depletedHc": 26,
+              "total": 20798,
+              "score": 56.8
+            }
+          },
+          {
+            "mspId": "msp_001",
+            "cohort": "CRC_ThomasAM_2022",
+            "lineage": "GTDB: Escherichia coli",
+            "geneCategory": "accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 7308,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": {
+              "enriched": 11712,
+              "depleted": 322,
+              "neutral": 1532,
+              "enrichedHc": 2688,
+              "depletedHc": 39,
+              "total": 13566,
+              "score": 84.0
+            }
+          },
+          {
+            "mspId": "msp_0028",
+            "cohort": "Healthy_HansenLBS_2018",
+            "lineage": "GTDB: Escherichia coli",
+            "geneCategory": "accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 5673,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": null
+          },
+          {
+            "mspId": "msp_004",
+            "cohort": "Healthy_LifeLinesDEEP",
+            "lineage": "GTDB: Escherichia | MetaPhlAn: Escherichia coli",
+            "geneCategory": "accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 9414,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": null
+          },
+          {
+            "mspId": "msp_004",
+            "cohort": "IBD_HMP2",
+            "lineage": "GTDB: Escherichia coli",
+            "geneCategory": "accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 9441,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": {
+              "enriched": 10635,
+              "depleted": 365,
+              "neutral": 2055,
+              "enrichedHc": 1709,
+              "depletedHc": 67,
+              "total": 13055,
+              "score": 78.7
+            }
+          },
+          {
+            "mspId": "msp_006",
+            "cohort": "IBD_LewisJD_2015",
+            "lineage": "GTDB: Escherichia coli",
+            "geneCategory": "accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 9310,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": {
+              "enriched": 12624,
+              "depleted": 414,
+              "neutral": 2772,
+              "enrichedHc": 3874,
+              "depletedHc": 75,
+              "total": 15810,
+              "score": 77.2
+            }
+          },
+          {
+            "mspId": "msp_082",
+            "cohort": "IBD_IjazUZ_2017",
+            "lineage": "GTDB: Escherichia coli | MetaPhlAn: Clostridium clostridioforme",
+            "geneCategory": "core",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 1513,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": {
+              "enriched": 2571,
+              "depleted": 104,
+              "neutral": 264,
+              "enrichedHc": 401,
+              "depletedHc": 2,
+              "total": 2939,
+              "score": 83.9
+            }
+          }
+        ]
+      },
+      "neighborhood": {
+        "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+        "status": "ok",
+        "familyType": "MCGC",
+        "representativeId": "MGX.MCGC.v2.WxQizbddOWBL",
+        "window": 5,
+        "minSupportPct": 10.0,
+        "selectedMspId": null,
+        "neighbors": [],
+        "loci": []
+      }
+    },
+    "MGX.MCGC.v2.G71ElNH454w6": {
+      "representativeId": "MGX.MCGC.v2.G71ElNH454w6",
+      "familyType": "MCGC",
+      "msp_context": {
+        "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+        "status": "ok",
+        "familyType": "MCGC",
+        "representativeId": "MGX.MCGC.v2.G71ElNH454w6",
+        "consensus": {
+          "topMspId": "NA",
+          "topLineage": "NA",
+          "topGeneCategory": "NA"
+        },
+        "mspItems": []
+      },
+      "neighborhood": {
+        "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+        "status": "ok",
+        "familyType": "MCGC",
+        "representativeId": "MGX.MCGC.v2.G71ElNH454w6",
+        "window": 5,
+        "minSupportPct": 10.0,
+        "selectedMspId": null,
+        "neighbors": [],
+        "loci": []
+      }
+    },
+    "MGX.MCPC.v2.nh3SSp6xjgLx": {
+      "representativeId": "MGX.MCPC.v2.nh3SSp6xjgLx",
+      "familyType": "MCPC",
+      "msp_context": {
+        "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+        "status": "ok",
+        "familyType": "MCPC",
+        "representativeId": "MGX.MCPC.v2.nh3SSp6xjgLx",
+        "consensus": {
+          "topMspId": "msp_0003",
+          "topLineage": "GTDB: Escherichia | MetaPhlAn: Escherichia coli",
+          "topGeneCategory": "accessory"
+        },
+        "mspItems": [
+          {
+            "mspId": "msp_0003",
+            "cohort": "Healthy_PREDICT1_2021",
+            "lineage": "GTDB: Escherichia | MetaPhlAn: Escherichia coli",
+            "geneCategory": "accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 13835,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": null
+          },
+          {
+            "mspId": "msp_0003",
+            "cohort": "IBD_Elinav_2022",
+            "lineage": "GTDB: Unclassified Bacteria | MetaPhlAn: Escherichia coli",
+            "geneCategory": "accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 21828,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": {
+              "enriched": 25556,
+              "depleted": 846,
+              "neutral": 3145,
+              "enrichedHc": 17799,
+              "depletedHc": 331,
+              "total": 29547,
+              "score": 83.6
+            }
+          },
+          {
+            "mspId": "msp_001",
+            "cohort": "Healthy_MehtaRS_2018",
+            "lineage": "GTDB: Escherichia coli",
+            "geneCategory": "shared_accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 7406,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": null
+          },
+          {
+            "mspId": "msp_001",
+            "cohort": "IBD_PROTECT_2022",
+            "lineage": "GTDB: Escherichia coli",
+            "geneCategory": "accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 8107,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": null
+          },
+          {
+            "mspId": "msp_001",
+            "cohort": "CRC_YachidaS_2019",
+            "lineage": "GTDB: Escherichia | MetaPhlAn: Escherichia coli",
+            "geneCategory": "shared_accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 12456,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": {
+              "enriched": 12484,
+              "depleted": 668,
+              "neutral": 7646,
+              "enrichedHc": 2874,
+              "depletedHc": 26,
+              "total": 20798,
+              "score": 56.8
+            }
+          },
+          {
+            "mspId": "msp_001",
+            "cohort": "CRC_ThomasAM_2022",
+            "lineage": "GTDB: Escherichia coli",
+            "geneCategory": "accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 7308,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": {
+              "enriched": 11712,
+              "depleted": 322,
+              "neutral": 1532,
+              "enrichedHc": 2688,
+              "depletedHc": 39,
+              "total": 13566,
+              "score": 84.0
+            }
+          },
+          {
+            "mspId": "msp_0028",
+            "cohort": "Healthy_HansenLBS_2018",
+            "lineage": "GTDB: Escherichia coli",
+            "geneCategory": "accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 5673,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": null
+          },
+          {
+            "mspId": "msp_004",
+            "cohort": "Healthy_LifeLinesDEEP",
+            "lineage": "GTDB: Escherichia | MetaPhlAn: Escherichia coli",
+            "geneCategory": "accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 9414,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": null
+          },
+          {
+            "mspId": "msp_004",
+            "cohort": "IBD_HMP2",
+            "lineage": "GTDB: Escherichia coli",
+            "geneCategory": "accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 9441,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": {
+              "enriched": 10635,
+              "depleted": 365,
+              "neutral": 2055,
+              "enrichedHc": 1709,
+              "depletedHc": 67,
+              "total": 13055,
+              "score": 78.7
+            }
+          },
+          {
+            "mspId": "msp_006",
+            "cohort": "IBD_LewisJD_2015",
+            "lineage": "GTDB: Escherichia coli",
+            "geneCategory": "accessory",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 9310,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": {
+              "enriched": 12624,
+              "depleted": 414,
+              "neutral": 2772,
+              "enrichedHc": 3874,
+              "depletedHc": 75,
+              "total": 15810,
+              "score": 77.2
+            }
+          },
+          {
+            "mspId": "msp_082",
+            "cohort": "IBD_IjazUZ_2017",
+            "lineage": "GTDB: Escherichia coli | MetaPhlAn: Clostridium clostridioforme",
+            "geneCategory": "core",
+            "support": {
+              "nCohorts": 1,
+              "nGenes": 1,
+              "totalGenes": 1513,
+              "nDetectedSamples": 341,
+              "healthyPrevPct": 1.83,
+              "ibdPrevPct": 6.21,
+              "crcPrevPct": 7.62
+            },
+            "enrichment": {
+              "enriched": 2571,
+              "depleted": 104,
+              "neutral": 264,
+              "enrichedHc": 401,
+              "depletedHc": 2,
+              "total": 2939,
+              "score": 83.9
+            }
+          }
+        ]
+      },
+      "neighborhood": {
+        "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+        "status": "ok",
+        "familyType": "MCPC",
+        "representativeId": "MGX.MCPC.v2.nh3SSp6xjgLx",
+        "window": 5,
+        "minSupportPct": 10.0,
+        "selectedMspId": null,
+        "neighbors": [],
+        "loci": []
+      }
+    }
+  },
+  "extraction": {
+    "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+    "status": "done",
+    "errorMessage": null,
+    "filters": {
+      "eValue": "0.01",
+      "identityPercent": "95.0",
+      "bitscore": "0.0",
+      "coverage": "90.0"
+    },
+    "results": {
+      "N_cohort": 20,
+      "N_Healthy_cohort": 7,
+      "N_IBD_cohort": 7,
+      "N_CRC_cohort": 6,
+      "N_Healthy_sample": 106.0,
+      "N_IBD_sample": 148.0,
+      "N_CRC_sample": 48.0,
+      "prec_sample": 3.6,
+      "prec_Healthy_sample": 1.85,
+      "prec_IBD_sample": 6.21,
+      "prec_CRC_sample": 7.62,
+      "taxonomy": [
+        "Escherichia",
+        "Escherichia coli",
+        "Unclassified Bacteria"
+      ],
+      "domain_annotation": [
+        "PF08020#PF08020"
+      ],
+      "TaxonomySankey": {
+        "nodes": [
+          {
+            "name": "Bacteria"
+          },
+          {
+            "name": "Pseudomonadota"
+          },
+          {
+            "name": "Enterobacteriaceae"
+          },
+          {
+            "name": "Escherichia"
+          },
+          {
+            "name": "Escherichia coli"
+          },
+          {
+            "name": "ungrouped"
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          }
+        ],
+        "links": [
+          {
+            "source": 0.0,
+            "target": 1.0,
+            "value": 94.4
+          },
+          {
+            "source": 1.0,
+            "target": 2.0,
+            "value": 94.4
+          },
+          {
+            "source": 2.0,
+            "target": 3.0,
+            "value": 94.4
+          },
+          {
+            "source": 3.0,
+            "target": 4.0,
+            "value": 94.4
+          },
+          {
+            "source": 5.0,
+            "target": 6.0,
+            "value": 5.6
+          },
+          {
+            "source": 6.0,
+            "target": 7.0,
+            "value": 5.6
+          },
+          {
+            "source": 7.0,
+            "target": 8.0,
+            "value": 5.6
+          },
+          {
+            "source": 8.0,
+            "target": 9.0,
+            "value": 5.6
+          }
+        ]
+      }
+    }
+  },
+  "details": {
+    "IBD": {
+      "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+      "prec_data": [
+        {
+          "disease": "control",
+          "value": 2.84
+        },
+        {
+          "disease": "CD",
+          "value": 4.91
+        },
+        {
+          "disease": "UC",
+          "value": 8.06
+        }
+      ],
+      "barplot_data": [
+        {
+          "label": "IBD_HMP2, ctrl",
+          "prev": 3.52,
+          "disease": "control"
+        },
+        {
+          "label": "IBD_HMP2, CD",
+          "prev": 4.01,
+          "disease": "CD"
+        },
+        {
+          "label": "IBD_HMP2, UC",
+          "prev": 5.52,
+          "disease": "UC"
+        },
+        {
+          "label": "IBD_Elinav_2022, ctrl",
+          "prev": 3.49,
+          "disease": "control"
+        },
+        {
+          "label": "IBD_Elinav_2022, CD",
+          "prev": 5.83,
+          "disease": "CD"
+        },
+        {
+          "label": "IBD_Elinav_2022, UC",
+          "prev": 7.98,
+          "disease": "UC"
+        },
+        {
+          "label": "IBD_IjazUZ_2017, ctrl",
+          "prev": 0.0,
+          "disease": "control"
+        },
+        {
+          "label": "IBD_IjazUZ_2017, CD",
+          "prev": 12.5,
+          "disease": "CD"
+        },
+        {
+          "label": "IBD_HallAB_2017, ctrl",
+          "prev": 0.0,
+          "disease": "control"
+        },
+        {
+          "label": "IBD_HallAB_2017, CD",
+          "prev": 1.14,
+          "disease": "CD"
+        },
+        {
+          "label": "IBD_HallAB_2017, UC",
+          "prev": 2.04,
+          "disease": "UC"
+        },
+        {
+          "label": "IBD_HeQ_2017, ctrl",
+          "prev": 1.89,
+          "disease": "control"
+        },
+        {
+          "label": "IBD_HeQ_2017, CD",
+          "prev": 10.2,
+          "disease": "CD"
+        },
+        {
+          "label": "IBD_LewisJD_2015, ctrl",
+          "prev": 0.0,
+          "disease": "control"
+        },
+        {
+          "label": "IBD_LewisJD_2015, CD",
+          "prev": 5.54,
+          "disease": "CD"
+        }
+      ],
+      "stack_barplot_data": [
+        {
+          "label": "IBD_HMP2, ctrl",
+          "prev_high": 0.7,
+          "prev_middle": 2.82,
+          "prev_low": 5.4,
+          "disease": "control"
+        },
+        {
+          "label": "IBD_HMP2, CD",
+          "prev_high": 0.8,
+          "prev_middle": 3.21,
+          "prev_low": 4.28,
+          "disease": "CD"
+        },
+        {
+          "label": "IBD_HMP2, UC",
+          "prev_high": 3.09,
+          "prev_middle": 2.43,
+          "prev_low": 3.09,
+          "disease": "UC"
+        },
+        {
+          "label": "IBD_Elinav_2022, ctrl",
+          "prev_high": 2.18,
+          "prev_middle": 1.31,
+          "prev_low": 3.06,
+          "disease": "control"
+        },
+        {
+          "label": "IBD_Elinav_2022, CD",
+          "prev_high": 3.33,
+          "prev_middle": 2.5,
+          "prev_low": 3.33,
+          "disease": "CD"
+        },
+        {
+          "label": "IBD_Elinav_2022, UC",
+          "prev_high": 4.79,
+          "prev_middle": 3.19,
+          "prev_low": 5.85,
+          "disease": "UC"
+        },
+        {
+          "label": "IBD_IjazUZ_2017, ctrl",
+          "prev_high": 0.0,
+          "prev_middle": 0.0,
+          "prev_low": 7.89,
+          "disease": "control"
+        },
+        {
+          "label": "IBD_IjazUZ_2017, CD",
+          "prev_high": 3.57,
+          "prev_middle": 8.93,
+          "prev_low": 10.71,
+          "disease": "CD"
+        },
+        {
+          "label": "IBD_HallAB_2017, ctrl",
+          "prev_high": 0.0,
+          "prev_middle": 0.0,
+          "prev_low": 2.74,
+          "disease": "control"
+        },
+        {
+          "label": "IBD_HallAB_2017, CD",
+          "prev_high": 1.14,
+          "prev_middle": 0.0,
+          "prev_low": 1.14,
+          "disease": "CD"
+        },
+        {
+          "label": "IBD_HallAB_2017, UC",
+          "prev_high": 0.0,
+          "prev_middle": 2.04,
+          "prev_low": 4.08,
+          "disease": "UC"
+        },
+        {
+          "label": "IBD_HeQ_2017, ctrl",
+          "prev_high": 0.0,
+          "prev_middle": 1.89,
+          "prev_low": 0.0,
+          "disease": "control"
+        },
+        {
+          "label": "IBD_HeQ_2017, CD",
+          "prev_high": 6.12,
+          "prev_middle": 4.08,
+          "prev_low": 0.0,
+          "disease": "CD"
+        },
+        {
+          "label": "IBD_LewisJD_2015, ctrl",
+          "prev_high": 0.0,
+          "prev_middle": 0.0,
+          "prev_low": 3.85,
+          "disease": "control"
+        },
+        {
+          "label": "IBD_LewisJD_2015, CD",
+          "prev_high": 2.92,
+          "prev_middle": 2.62,
+          "prev_low": 6.41,
+          "disease": "CD"
+        }
+      ],
+      "scatter_plot_data": [
+        {
+          "mean_FC": 0.01,
+          "log10_pval": 0.16,
+          "disease": "CD",
+          "label": "IBD_HMP2, CD:ctrl"
+        },
+        {
+          "mean_FC": 0.23,
+          "log10_pval": 0.84,
+          "disease": "UC",
+          "label": "IBD_HMP2, UC:ctrl"
+        },
+        {
+          "mean_FC": 0.06,
+          "log10_pval": 0.5,
+          "disease": "CD",
+          "label": "IBD_Elinav_2022, CD:ctrl"
+        },
+        {
+          "mean_FC": 0.23,
+          "log10_pval": 1.33,
+          "disease": "UC",
+          "label": "IBD_Elinav_2022, UC:ctrl"
+        },
+        {
+          "mean_FC": 0.34,
+          "log10_pval": 1.6,
+          "disease": "CD",
+          "label": "IBD_IjazUZ_2017, CD:ctrl"
+        },
+        {
+          "mean_FC": 0.08,
+          "log10_pval": 0.43,
+          "disease": "CD",
+          "label": "IBD_HallAB_2017, CD:ctrl"
+        },
+        {
+          "mean_FC": 0.05,
+          "log10_pval": 0.65,
+          "disease": "UC",
+          "label": "IBD_HallAB_2017, UC:ctrl"
+        },
+        {
+          "mean_FC": 0.27,
+          "log10_pval": 1.13,
+          "disease": "CD",
+          "label": "IBD_HeQ_2017, CD:ctrl"
+        },
+        {
+          "mean_FC": 0.38,
+          "log10_pval": 0.66,
+          "disease": "CD",
+          "label": "IBD_LewisJD_2015, CD:ctrl"
+        }
+      ],
+      "taxonomy": [
+        "Escherichia coli",
+        "Unclassified Bacteria"
+      ],
+      "TaxonomySankey": {
+        "nodes": [
+          {
+            "name": "Bacteria"
+          },
+          {
+            "name": "Pseudomonadota"
+          },
+          {
+            "name": "Enterobacteriaceae"
+          },
+          {
+            "name": "Escherichia"
+          },
+          {
+            "name": "Escherichia coli"
+          },
+          {
+            "name": "ungrouped"
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          }
+        ],
+        "links": [
+          {
+            "source": 0.0,
+            "target": 1.0,
+            "value": 94.4
+          },
+          {
+            "source": 1.0,
+            "target": 2.0,
+            "value": 94.4
+          },
+          {
+            "source": 2.0,
+            "target": 3.0,
+            "value": 94.4
+          },
+          {
+            "source": 3.0,
+            "target": 4.0,
+            "value": 94.4
+          },
+          {
+            "source": 5.0,
+            "target": 6.0,
+            "value": 3.5
+          },
+          {
+            "source": 6.0,
+            "target": 7.0,
+            "value": 3.5
+          },
+          {
+            "source": 7.0,
+            "target": 8.0,
+            "value": 3.5
+          },
+          {
+            "source": 8.0,
+            "target": 9.0,
+            "value": 3.5
+          }
+        ]
+      }
+    },
+    "CRC": {
+      "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+      "prec_data": [
+        {
+          "disease": "control",
+          "value": 3.28
+        },
+        {
+          "disease": "CRC",
+          "value": 7.62
+        }
+      ],
+      "barplot_data": [
+        {
+          "label": "CRC_YangY_2021, ctrl",
+          "prev": 1.0,
+          "disease": "control"
+        },
+        {
+          "label": "CRC_YangY_2021, CRC",
+          "prev": 4.0,
+          "disease": "CRC"
+        },
+        {
+          "label": "CRC_YachidaS_2019, ctrl",
+          "prev": 4.47,
+          "disease": "control"
+        },
+        {
+          "label": "CRC_YachidaS_2019, CRC",
+          "prev": 7.36,
+          "disease": "CRC"
+        },
+        {
+          "label": "CRC_HanniganGD_2017, ctrl",
+          "prev": 7.14,
+          "disease": "control"
+        },
+        {
+          "label": "CRC_HanniganGD_2017, CRC",
+          "prev": 22.22,
+          "disease": "CRC"
+        },
+        {
+          "label": "CRC_ThomasAM_2022, ctrl",
+          "prev": 3.85,
+          "disease": "control"
+        },
+        {
+          "label": "CRC_ThomasAM_2022, CRC",
+          "prev": 11.48,
+          "disease": "CRC"
+        },
+        {
+          "label": "CRC_YuJ_2015, ctrl",
+          "prev": 1.85,
+          "disease": "control"
+        },
+        {
+          "label": "CRC_YuJ_2015, CRC",
+          "prev": 6.76,
+          "disease": "CRC"
+        },
+        {
+          "label": "CRC_LiuNN_2020, ctrl",
+          "prev": 2.33,
+          "disease": "control"
+        },
+        {
+          "label": "CRC_LiuNN_2020, CRC",
+          "prev": 8.75,
+          "disease": "CRC"
+        }
+      ],
+      "stack_barplot_data": [
+        {
+          "label": "CRC_YangY_2021, ctrl",
+          "prev_high": 0.0,
+          "prev_middle": 1.0,
+          "prev_low": 4.0,
+          "disease": "control"
+        },
+        {
+          "label": "CRC_YangY_2021, CRC",
+          "prev_high": 2.0,
+          "prev_middle": 2.0,
+          "prev_low": 3.0,
+          "disease": "CRC"
+        },
+        {
+          "label": "CRC_YachidaS_2019, ctrl",
+          "prev_high": 0.69,
+          "prev_middle": 3.78,
+          "prev_low": 6.53,
+          "disease": "control"
+        },
+        {
+          "label": "CRC_YachidaS_2019, CRC",
+          "prev_high": 1.16,
+          "prev_middle": 6.2,
+          "prev_low": 5.04,
+          "disease": "CRC"
+        },
+        {
+          "label": "CRC_HanniganGD_2017, ctrl",
+          "prev_high": 0.0,
+          "prev_middle": 7.14,
+          "prev_low": 3.57,
+          "disease": "control"
+        },
+        {
+          "label": "CRC_HanniganGD_2017, CRC",
+          "prev_high": 11.11,
+          "prev_middle": 11.11,
+          "prev_low": 0.0,
+          "disease": "CRC"
+        },
+        {
+          "label": "CRC_ThomasAM_2022, ctrl",
+          "prev_high": 1.92,
+          "prev_middle": 1.92,
+          "prev_low": 1.92,
+          "disease": "control"
+        },
+        {
+          "label": "CRC_ThomasAM_2022, CRC",
+          "prev_high": 1.64,
+          "prev_middle": 9.84,
+          "prev_low": 6.56,
+          "disease": "CRC"
+        },
+        {
+          "label": "CRC_YuJ_2015, ctrl",
+          "prev_high": 0.0,
+          "prev_middle": 1.85,
+          "prev_low": 7.41,
+          "disease": "control"
+        },
+        {
+          "label": "CRC_YuJ_2015, CRC",
+          "prev_high": 4.05,
+          "prev_middle": 2.7,
+          "prev_low": 4.05,
+          "disease": "CRC"
+        },
+        {
+          "label": "CRC_LiuNN_2020, ctrl",
+          "prev_high": 0.0,
+          "prev_middle": 2.33,
+          "prev_low": 2.33,
+          "disease": "control"
+        },
+        {
+          "label": "CRC_LiuNN_2020, CRC",
+          "prev_high": 0.0,
+          "prev_middle": 8.75,
+          "prev_low": 7.5,
+          "disease": "CRC"
+        }
+      ],
+      "scatter_plot_data": [
+        {
+          "mean_FC": 0.13,
+          "log10_pval": 0.75,
+          "disease": "CRC",
+          "label": "CRC_YangY_2021, CRC:ctrl"
+        },
+        {
+          "mean_FC": 0.08,
+          "log10_pval": 0.87,
+          "disease": "CRC",
+          "label": "CRC_YachidaS_2019, CRC:ctrl"
+        },
+        {
+          "mean_FC": 0.37,
+          "log10_pval": 0.94,
+          "disease": "CRC",
+          "label": "CRC_HanniganGD_2017, CRC:ctrl"
+        },
+        {
+          "mean_FC": -0.07,
+          "log10_pval": 0.84,
+          "disease": "CRC",
+          "label": "CRC_ThomasAM_2022, CRC:ctrl"
+        },
+        {
+          "mean_FC": 0.36,
+          "log10_pval": 0.71,
+          "disease": "CRC",
+          "label": "CRC_YuJ_2015, CRC:ctrl"
+        },
+        {
+          "mean_FC": 0.07,
+          "log10_pval": 1.12,
+          "disease": "CRC",
+          "label": "CRC_LiuNN_2020, CRC:ctrl"
+        }
+      ],
+      "taxonomy": [
+        "Escherichia",
+        "Escherichia coli"
+      ],
+      "TaxonomySankey": {
+        "nodes": [
+          {
+            "name": "Bacteria"
+          },
+          {
+            "name": "Pseudomonadota"
+          },
+          {
+            "name": "Enterobacteriaceae"
+          },
+          {
+            "name": "Escherichia"
+          },
+          {
+            "name": "Escherichia coli"
+          },
+          {
+            "name": "ungrouped"
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          }
+        ],
+        "links": [
+          {
+            "source": 0.0,
+            "target": 1.0,
+            "value": 69.9
+          },
+          {
+            "source": 1.0,
+            "target": 2.0,
+            "value": 69.9
+          },
+          {
+            "source": 2.0,
+            "target": 3.0,
+            "value": 69.9
+          },
+          {
+            "source": 3.0,
+            "target": 4.0,
+            "value": 69.9
+          },
+          {
+            "source": 5.0,
+            "target": 6.0,
+            "value": 30.1
+          },
+          {
+            "source": 6.0,
+            "target": 7.0,
+            "value": 30.1
+          },
+          {
+            "source": 7.0,
+            "target": 8.0,
+            "value": 30.1
+          },
+          {
+            "source": 8.0,
+            "target": 9.0,
+            "value": 30.1
+          }
+        ]
+      }
+    }
+  }
+}

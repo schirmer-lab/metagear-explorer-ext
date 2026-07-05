@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: >-
+  MetaGEAR Explorer — case studies and figure reproducibility
+message: >-
+  If you use this repository, please cite both the MetaGEAR Explorer manuscript
+  and this software/data archive.
+type: software
+authors:
+  - given-names: Emilio
+    family-names: Ríos
+    affiliation: Technical University of Munich
+  - given-names: Shen
+    family-names: Jin
+    affiliation: Technical University of Munich
+  - given-names: Chunyang
+    family-names: Zhang
+    affiliation: Technical University of Munich
+  - given-names: Florian
+    family-names: Neuhaus
+    affiliation: Technical University of Munich
+  - given-names: Xiheng
+    family-names: He
+    affiliation: Technical University of Munich
+  - given-names: Svenja
+    family-names: Weißenberger
+    affiliation: Technical University of Munich
+  - given-names: Melanie
+    family-names: Schirmer
+    affiliation: Technical University of Munich
+    email: melanie.schirmer@tum.de
+repository-code: https://github.com/schirmer-lab/metagear-explorer-ext
+url: https://metagear-explorer.schirmerlab.de
+license: MIT
+version: 1.0.0
