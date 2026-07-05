@@ -60,13 +60,18 @@ def composition(d, g):
     out["Other"] = max(0.0, 100 - sum(out.values())); return out
 
 def direction_counts(d, dis):
-    ce = d["evidence_summary"]["cohortEffect"][dis]
-    # Match the platform's Cohort Effect Direction panel: neutral is derived from nCohorts, NOT
-    # the per-comparison count (apps/web/.../OverviewPage.jsx:141 ->
-    # nNeutral = max(nCohorts - nPositive - nNegative, 0)). nPositive counts CD/UC sub-group
-    # comparisons, so it can exceed nCohorts; using the scatter length here over-counts neutral.
-    n = ce["nCohorts"]
-    return ce["nPositive"], max(0, n - ce["nPositive"] - ce["nNegative"]), ce["nNegative"]
+    # Count per-comparison directions directly from the per-comparison points (the same data
+    # and p <= 0.05 classification used by Figure 3B and Supplementary Table 3), so the bar is
+    # comparison-level throughout and enriched/neutral/depleted sum to the number of testable
+    # sub-group comparisons. The platform Overview panel instead derives neutral from nCohorts
+    # (nNeutral = max(nCohorts - nPositive - nNegative, 0)); because nPositive counts CD/UC
+    # sub-group comparisons it can exceed nCohorts, which dropped the one neutral IBD
+    # comparison (IjazUZ CD) from view.
+    SIG = 1.30  # -log10(0.05)
+    sp = d["details"][dis.upper()]["scatter_plot_data"]
+    enr = sum(1 for p in sp if p["log10_pval"] >= SIG and p["mean_FC"] > 0)
+    dep = sum(1 for p in sp if p["log10_pval"] >= SIG and p["mean_FC"] < 0)
+    return enr, len(sp) - enr - dep, dep
 
 
 def set_theme():
@@ -120,8 +125,8 @@ def panel_a(ax, bl):
                                     fc="#eef2f7", ec="#a9bdd4", lw=0.9, mutation_aspect=0.5))
         ax.text(x + 0.117, 0.332, dnm, ha="center", va="center", fontsize=6.0, color="#33506e")
     rule(0.20)
-    ax.text(0.0, 0.115, r"Sequence (BLASTn)  $\rightarrow$  1 family ($\it{E.\ coli}$)", fontsize=7, color=INK)
-    ax.text(0.0, 0.02, r"Domain pivot  $\rightarrow$  160 families", fontsize=7, color=INK, fontweight="bold")
+    ax.text(0.0, 0.115, r"Sequence (BLASTn)  $\rightarrow$  1 gene family ($\it{E.\ coli}$)", fontsize=7, color=INK)
+    ax.text(0.0, 0.02, r"Domain pivot  $\rightarrow$  160 gene families", fontsize=7, color=INK, fontweight="bold")
 
 
 def vlabel(v):  # uniform 2 decimals; a clean 100 prints as "100" (avoids false-precision 100.00)

@@ -101,7 +101,7 @@ def panel_c(ax, dm):
     ax.set_xticks([0, 0.3, 1, 3, 10]); ax.set_yticks([0, 0.3, 1, 3, 10])
     ax.set_xticklabels(["0", "0.3", "1", "3", "10"]); ax.set_yticklabels(["0", "0.3", "1", "3", "10"])
     ax.set_xlabel("Healthy prevalence (%)"); ax.set_ylabel("IBD prevalence (%)")
-    ax.text(0.96, 0.05, f"{int(enr.sum())} of 160\nIBD-enriched", transform=ax.transAxes,
+    ax.text(0.96, 0.05, f"{int(enr.sum())} of 160\nhigher in IBD", transform=ax.transAxes,
             ha="right", va="bottom", fontsize=6.3, color=MUT)
 
 
