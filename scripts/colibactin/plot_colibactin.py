@@ -85,6 +85,8 @@ def panel_a(at, ab, dm):
         ax.axvline(2.5, color=FAINT, lw=1.0, zorder=0)
     at.spines["bottom"].set_visible(False); ab.spines["top"].set_visible(False)
     break_marks(at, ab)
+    ab.set_ylabel("Detection prevalence (%)")
+    ab.yaxis.set_label_coords(-0.17, 0.9)
     head(at, "A", "Detection prevalence (%)")
     ab.legend(loc="upper left", bbox_to_anchor=(0.0, 1.0), fontsize=6.5)
 
@@ -111,6 +113,8 @@ def panel_b(at, ab, dm):
     at.set_xticks([]); ab.set_xticks(x); ab.set_xticklabels(GROUPS)
     at.spines["bottom"].set_visible(False); ab.spines["top"].set_visible(False)
     break_marks(at, ab)
+    ab.set_ylabel("Relative share (%)")
+    ab.yaxis.set_label_coords(-0.16, 0.9)
     head(at, "B", "DUF1706 composition (relative %)")
     ab.legend(loc="upper center", bbox_to_anchor=(0.5, -0.30), ncol=2, fontsize=6.3, handlelength=1.3)
 
@@ -125,7 +129,8 @@ def panel_c(ax, dm):
         for b, v in zip(bars, vals):
             ax.text(b.get_x() + b.get_width() / 2, v + 1.5, vlabel(v), ha="center", va="bottom", fontsize=6, color=MUT)
     ax.set_xticks(x); ax.set_xticklabels([q for q, _ in queries], fontsize=7.5)
-    ax.set_ylim(0, 112); ax.legend(loc="upper right", ncol=3, fontsize=6.5)
+    ax.set_ylim(0, 112); ax.set_ylabel(r"$\it{E.\ coli}$ share (%)")
+    ax.legend(loc="upper right", ncol=3, fontsize=6.5)
 
 
 def panel_d(ax, dm):
@@ -136,6 +141,7 @@ def panel_d(ax, dm):
         ax.text(k, vals[k] + 1.0, vlabel(vals[k]), ha="center", va="bottom", fontsize=7, color=MUT)
     ax.set_xticks(range(len(GROUPS))); ax.set_xticklabels(GROUPS, fontsize=7.5)
     ax.set_ylim(0, 80)
+    ax.set_ylabel("Detection prevalence (%)")
     ax.text(0.5, 0.97, f"Dominant unclassified family\n{vlabel(info['total'])}% overall · {info['cohorts']}/24 cohorts · 100% ungrouped",
             transform=ax.transAxes, ha="center", va="top", fontsize=5.9, color=MUT, linespacing=1.4)
 

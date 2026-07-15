@@ -81,9 +81,13 @@ def panel_b(ax, dm):
                     markersize=6, label=k) for k in ("enriched", "neutral", "depleted")]
     grp_h = [Line2D([0], [0], marker=m, linestyle="none", markerfacecolor="#8a8a8a", markeredgecolor="white",
                     markersize=6, label=l) for m, l in (("o", "IBD"), ("s", "CRC"))]
-    leg1 = ax.legend(handles=sig_h, loc="upper left", bbox_to_anchor=(0.0, 1.0), fontsize=6.3, handletextpad=0.4)
+    leg1 = ax.legend(handles=sig_h, loc="upper left", bbox_to_anchor=(0.0, 1.0), fontsize=6.3, handletextpad=0.4,
+                     frameon=True, fancybox=False, facecolor="white", edgecolor="#c9c9c9", framealpha=0.95)
+    leg1.get_frame().set_linewidth(0.6)
     ax.add_artist(leg1)
-    ax.legend(handles=grp_h, loc="upper left", bbox_to_anchor=(0.0, 0.66), fontsize=6.3, handletextpad=0.4)
+    leg2 = ax.legend(handles=grp_h, loc="upper left", bbox_to_anchor=(0.0, 0.63), fontsize=6.3, handletextpad=0.4,
+                     frameon=True, fancybox=False, facecolor="white", edgecolor="#c9c9c9", framealpha=0.95)
+    leg2.get_frame().set_linewidth(0.6)
 
 
 def panel_c(ax, dm):
@@ -118,6 +122,7 @@ def panel_d(ax):
     enr = det["enrichment"]["ibd"]; ibd_enr = 100.0 * enr["enriched"] / max(enr["total"], 1)
     ax.set_xticks(range(len(groups))); ax.set_xticklabels(groups, fontsize=7.5)
     ax.set_ylim(0, 70)
+    ax.set_ylabel("Detection prevalence (%)")
     ax.text(0.5, 0.97, f"{MSP_ACC}\n{det['geneBreakdown']['total']:,} genes · {acc/tot*100:.0f}% accessory · {ibd_enr:.0f}% IBD-enriched",
             transform=ax.transAxes, ha="center", va="top", fontsize=5.9, color=MUT, linespacing=1.4)
 

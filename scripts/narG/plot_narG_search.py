@@ -152,6 +152,7 @@ def panel_b(ax, bl, dm):
     _grouped(ax, [GENE, DOMS], sv, ymax=70)
     ax.set_xticklabels([f"{GENE}\n(Sequence search)", f"{DOMS}\n(Domain search)"], fontsize=7)
     ax.set_ylim(0, 70)
+    ax.set_ylabel("Detection prevalence (%)")
     ax.legend(loc="upper left", bbox_to_anchor=(0.0, 1.0))
     for s in ("left",): ax.spines[s].set_visible(True)
 
@@ -180,6 +181,7 @@ def panel_c(ax, bl, dm):
         ax.annotate(sname, xy=(c, 0), xycoords=ax.get_xaxis_transform(), xytext=(0, -13),
                     textcoords="offset points", ha="center", va="top", fontsize=7, annotation_clip=False)
     ax.set_ylim(0, 12)
+    ax.set_ylabel("Number of comparisons")
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, 1.0), ncol=3)
 
 
@@ -189,6 +191,7 @@ def panel_d(ax, bl, dm):
     _grouped(ax, [GENE, DOMS], sv, ymax=100)
     ax.set_xticklabels([GENE, DOMS], fontsize=7.5)
     ax.set_ylim(0, 112)
+    ax.set_ylabel(r"$\it{E.\ coli}$ share (%)")
     ax.legend(loc="upper right")
 
 
@@ -198,6 +201,7 @@ def panel_e(ax, dm):
     _grouped(ax, TAXA_E, {g: [comp[g][t] for t in TAXA_E] for g in GROUPS}, ymax=24)
     ax.set_xticklabels([TAXA_LBL[t] for t in TAXA_E], fontsize=7.5)
     ax.set_ylim(0, 24)
+    ax.set_ylabel("Taxonomic share (%)")
     ax.legend(loc="upper left", ncol=3)
 
 
