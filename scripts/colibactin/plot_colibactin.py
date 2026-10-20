@@ -7,7 +7,7 @@
      shares): the unclassified commensal-associated majority recedes in IBD and
      E. coli enters. (Absolute loss is shown by A + D.)
   C) Sequence-search E. coli share: clbS (~94%) vs ClbS-like-1 (25->62% IBD).
-  D) Dominant unclassified family MG-Gene-29025 prevalence (the absolute loss).
+  D) Dominant unclassified family MG-Gene-11365671 prevalence (the absolute loss).
 
 Matches Figure 2/3 (figtheme). PNG only, 600 dpi.
 """
@@ -134,7 +134,7 @@ def panel_c(ax, dm):
 
 
 def panel_d(ax, dm):
-    head(ax, "D", "MG-Gene-29025 prevalence (%)")
+    head(ax, "D", "MG-Gene-11365671 prevalence (%)")
     info = dominant(dm["PF08020"]); vals = [info[g] for g in GROUPS]
     for k, g in enumerate(GROUPS):
         ax.bar(k, vals[k], 0.62, color=GC[g], edgecolor="none", zorder=3)

@@ -172,6 +172,7 @@ class RunContext:
     summary_csv: Path
     debug_log: Path
     json_dir: Path
+    skip_family_details: bool = False
 
 
 class MetaGearAutomator:
@@ -283,6 +284,15 @@ class MetaGearAutomator:
         matches_data = record.get("matches") or {}
         for key in ("mcgcEntries", "mcpcEntries"):
             all_family_entries.extend(matches_data.get(key) or [])
+
+        if all_family_entries and self.ctx.skip_family_details:
+            # Two requests per family against a per-session hourly cap: for a domain
+            # search over a large family set this exceeds the quota many times over,
+            # and the server answers 429 without this client backing off. The figures
+            # read only matches and evidence_summary, so the loop is skippable.
+            log(dl, f"    -> Skipping per-family details for "
+                    f"{len(all_family_entries)} families (--no-family-details)")
+            all_family_entries = []
 
         if all_family_entries:
             log(dl, f"    -> Fetching family details for {len(all_family_entries)} families...")
@@ -585,6 +595,16 @@ def append_summary(summary_csv: Path, data: Dict) -> None:
     help="Run a domain (functional_group) search instead of BLAST.  Comma-separated Pfam IDs, e.g. PF08020.",
 )
 @click.option(
+    "--no-family-details",
+    "skip_family_details",
+    is_flag=True,
+    default=False,
+    show_default=True,
+    help="Skip the per-family MSP-context and neighborhood requests. Two requests per "
+         "matched family, so a domain search over thousands of families otherwise far "
+         "exceeds the per-session hourly rate limit. The figures do not read them.",
+)
+@click.option(
     "--append",
     is_flag=True,
     default=False,
@@ -611,6 +631,7 @@ def main(
     max_retries: int,
     timeout: int,
     verify_tls: bool,
+    skip_family_details: bool,
     evalue: str,
     identity: str,
     bitscore: str,
@@ -645,6 +666,7 @@ def main(
             max_retries=max_retries,
             timeout=timeout,
             verify_tls=verify_tls,
+            skip_family_details=skip_family_details,
             filters=filters,
             summary_csv=summary_csv,
             debug_log=debug_log,
@@ -712,6 +734,7 @@ def main(
         max_retries=max_retries,
         timeout=timeout,
         verify_tls=verify_tls,
+        skip_family_details=skip_family_details,
         filters=filters,
         summary_csv=summary_csv,
         debug_log=debug_log,

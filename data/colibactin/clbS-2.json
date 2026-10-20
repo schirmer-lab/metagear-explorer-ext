@@ -1,8 +1,8 @@
 {
   "sequence_name": "clbS-2",
   "search_type": "blastp",
-  "timestamp": "2026-03-12T22:18:45.029105",
-  "session_id": "16b19e2e-f2cb-4f27-b72b-a52b3116bdde",
+  "timestamp": "2026-10-20T17:11:44.064361",
+  "session_id": "e1685893-0873-4539-b99a-0e4a94c1c586",
   "status": "Success",
   "filters_used": {
     "eValue": "0.01",
@@ -11,7 +11,7 @@
     "coverage": "90"
   },
   "search": {
-    "id": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+    "id": "09fae321-06b4-469b-9de7-97120e01aaa6",
     "type": "blastp",
     "status": "done",
     "errorMessage": null,
@@ -31,22 +31,23 @@
     }
   },
   "matches": {
-    "id": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+    "id": "09fae321-06b4-469b-9de7-97120e01aaa6",
     "type": "blastp",
     "status": "done",
     "totalMatchedRows": 1,
     "matchedMcgcIds": [
-      "MGX.MCGC.v2.WxQizbddOWBL",
-      "MGX.MCGC.v2.G71ElNH454w6"
+      "Healthy_500FG::::cohort_merged__HV398__k119_53543::2::1367::1879::-",
+      "Healthy_PasolliE_2019::::cohort_merged__SRR7658632__k99_2338::1::219::731::+"
     ],
     "matchedMcpcIds": [
-      "MGX.MCPC.v2.nh3SSp6xjgLx"
+      "Healthy_500FG::::cohort_merged__HV398__k119_53543::2::1367::1879::-"
     ],
     "matchedDomains": [],
     "prevalenceMode": "sample_prevalence_min_rpkm",
     "mcgcEntries": [
       {
-        "representativeId": "MGX.MCGC.v2.WxQizbddOWBL",
+        "representativeId": "Healthy_500FG::::cohort_merged__HV398__k119_53543::2::1367::1879::-",
+        "accession": "MG-Gene-05370558",
         "familyType": "MCGC",
         "matchedMcgcCount": 1,
         "totalMatchedPrevalencePct": 3.67,
@@ -83,7 +84,8 @@
         "crcEnrichment": null
       },
       {
-        "representativeId": "MGX.MCGC.v2.G71ElNH454w6",
+        "representativeId": "Healthy_PasolliE_2019::::cohort_merged__SRR7658632__k99_2338::1::219::731::+",
+        "accession": "MG-Gene-22364082",
         "familyType": "MCGC",
         "matchedMcgcCount": 1,
         "totalMatchedPrevalencePct": 0.01,
@@ -105,7 +107,8 @@
     ],
     "mcpcEntries": [
       {
-        "representativeId": "MGX.MCPC.v2.nh3SSp6xjgLx",
+        "representativeId": "Healthy_500FG::::cohort_merged__HV398__k119_53543::2::1367::1879::-",
+        "accession": "MG-Prot-03538378",
         "familyType": "MCPC",
         "matchedMcgcCount": 1,
         "totalMatchedPrevalencePct": 3.67,
@@ -144,7 +147,7 @@
     ]
   },
   "evidence_summary": {
-    "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+    "searchId": "09fae321-06b4-469b-9de7-97120e01aaa6",
     "status": "ok",
     "prevalencePct": {
       "healthy": 1.85,
@@ -212,24 +215,24 @@
     }
   },
   "families": {
-    "MGX.MCGC.v2.WxQizbddOWBL": {
-      "representativeId": "MGX.MCGC.v2.WxQizbddOWBL",
-      "familyType": "MCGC",
+    "Healthy_500FG::::cohort_merged__HV398__k119_53543::2::1367::1879::-": {
+      "representativeId": "Healthy_500FG::::cohort_merged__HV398__k119_53543::2::1367::1879::-",
+      "familyType": "MCPC",
       "msp_context": {
-        "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+        "searchId": "09fae321-06b4-469b-9de7-97120e01aaa6",
         "status": "ok",
-        "familyType": "MCGC",
-        "representativeId": "MGX.MCGC.v2.WxQizbddOWBL",
+        "familyType": "MCPC",
+        "representativeId": "Healthy_500FG::::cohort_merged__HV398__k119_53543::2::1367::1879::-",
         "consensus": {
           "topMspId": "msp_0003",
-          "topLineage": "GTDB: Escherichia | MetaPhlAn: Escherichia coli",
+          "topLineage": "Escherichia coli",
           "topGeneCategory": "accessory"
         },
         "mspItems": [
           {
             "mspId": "msp_0003",
             "cohort": "Healthy_PREDICT1_2021",
-            "lineage": "GTDB: Escherichia | MetaPhlAn: Escherichia coli",
+            "lineage": "Escherichia coli",
             "geneCategory": "accessory",
             "support": {
               "nCohorts": 1,
@@ -245,7 +248,7 @@
           {
             "mspId": "msp_0003",
             "cohort": "IBD_Elinav_2022",
-            "lineage": "GTDB: Unclassified Bacteria | MetaPhlAn: Escherichia coli",
+            "lineage": "Escherichia coli",
             "geneCategory": "accessory",
             "support": {
               "nCohorts": 1,
@@ -269,7 +272,7 @@
           {
             "mspId": "msp_001",
             "cohort": "Healthy_MehtaRS_2018",
-            "lineage": "GTDB: Escherichia coli",
+            "lineage": "Escherichia coli",
             "geneCategory": "shared_accessory",
             "support": {
               "nCohorts": 1,
@@ -285,7 +288,7 @@
           {
             "mspId": "msp_001",
             "cohort": "IBD_PROTECT_2022",
-            "lineage": "GTDB: Escherichia coli",
+            "lineage": "Escherichia coli",
             "geneCategory": "accessory",
             "support": {
               "nCohorts": 1,
@@ -301,7 +304,7 @@
           {
             "mspId": "msp_001",
             "cohort": "CRC_YachidaS_2019",
-            "lineage": "GTDB: Escherichia | MetaPhlAn: Escherichia coli",
+            "lineage": "Escherichia coli",
             "geneCategory": "shared_accessory",
             "support": {
               "nCohorts": 1,
@@ -325,7 +328,7 @@
           {
             "mspId": "msp_001",
             "cohort": "CRC_ThomasAM_2022",
-            "lineage": "GTDB: Escherichia coli",
+            "lineage": "Escherichia coli",
             "geneCategory": "accessory",
             "support": {
               "nCohorts": 1,
@@ -349,7 +352,7 @@
           {
             "mspId": "msp_0028",
             "cohort": "Healthy_HansenLBS_2018",
-            "lineage": "GTDB: Escherichia coli",
+            "lineage": "Escherichia coli",
             "geneCategory": "accessory",
             "support": {
               "nCohorts": 1,
@@ -365,7 +368,7 @@
           {
             "mspId": "msp_004",
             "cohort": "Healthy_LifeLinesDEEP",
-            "lineage": "GTDB: Escherichia | MetaPhlAn: Escherichia coli",
+            "lineage": "Escherichia coli",
             "geneCategory": "accessory",
             "support": {
               "nCohorts": 1,
@@ -381,7 +384,7 @@
           {
             "mspId": "msp_004",
             "cohort": "IBD_HMP2",
-            "lineage": "GTDB: Escherichia coli",
+            "lineage": "Escherichia coli",
             "geneCategory": "accessory",
             "support": {
               "nCohorts": 1,
@@ -405,7 +408,7 @@
           {
             "mspId": "msp_006",
             "cohort": "IBD_LewisJD_2015",
-            "lineage": "GTDB: Escherichia coli",
+            "lineage": "Escherichia coli",
             "geneCategory": "accessory",
             "support": {
               "nCohorts": 1,
@@ -429,7 +432,7 @@
           {
             "mspId": "msp_082",
             "cohort": "IBD_IjazUZ_2017",
-            "lineage": "GTDB: Escherichia coli | MetaPhlAn: Clostridium clostridioforme",
+            "lineage": "NA",
             "geneCategory": "core",
             "support": {
               "nCohorts": 1,
@@ -453,10 +456,10 @@
         ]
       },
       "neighborhood": {
-        "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+        "searchId": "09fae321-06b4-469b-9de7-97120e01aaa6",
         "status": "ok",
-        "familyType": "MCGC",
-        "representativeId": "MGX.MCGC.v2.WxQizbddOWBL",
+        "familyType": "MCPC",
+        "representativeId": "Healthy_500FG::::cohort_merged__HV398__k119_53543::2::1367::1879::-",
         "window": 5,
         "minSupportPct": 10.0,
         "selectedMspId": null,
@@ -464,14 +467,14 @@
         "loci": []
       }
     },
-    "MGX.MCGC.v2.G71ElNH454w6": {
-      "representativeId": "MGX.MCGC.v2.G71ElNH454w6",
+    "Healthy_PasolliE_2019::::cohort_merged__SRR7658632__k99_2338::1::219::731::+": {
+      "representativeId": "Healthy_PasolliE_2019::::cohort_merged__SRR7658632__k99_2338::1::219::731::+",
       "familyType": "MCGC",
       "msp_context": {
-        "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+        "searchId": "09fae321-06b4-469b-9de7-97120e01aaa6",
         "status": "ok",
         "familyType": "MCGC",
-        "representativeId": "MGX.MCGC.v2.G71ElNH454w6",
+        "representativeId": "Healthy_PasolliE_2019::::cohort_merged__SRR7658632__k99_2338::1::219::731::+",
         "consensus": {
           "topMspId": "NA",
           "topLineage": "NA",
@@ -480,262 +483,10 @@
         "mspItems": []
       },
       "neighborhood": {
-        "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+        "searchId": "09fae321-06b4-469b-9de7-97120e01aaa6",
         "status": "ok",
         "familyType": "MCGC",
-        "representativeId": "MGX.MCGC.v2.G71ElNH454w6",
-        "window": 5,
-        "minSupportPct": 10.0,
-        "selectedMspId": null,
-        "neighbors": [],
-        "loci": []
-      }
-    },
-    "MGX.MCPC.v2.nh3SSp6xjgLx": {
-      "representativeId": "MGX.MCPC.v2.nh3SSp6xjgLx",
-      "familyType": "MCPC",
-      "msp_context": {
-        "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
-        "status": "ok",
-        "familyType": "MCPC",
-        "representativeId": "MGX.MCPC.v2.nh3SSp6xjgLx",
-        "consensus": {
-          "topMspId": "msp_0003",
-          "topLineage": "GTDB: Escherichia | MetaPhlAn: Escherichia coli",
-          "topGeneCategory": "accessory"
-        },
-        "mspItems": [
-          {
-            "mspId": "msp_0003",
-            "cohort": "Healthy_PREDICT1_2021",
-            "lineage": "GTDB: Escherichia | MetaPhlAn: Escherichia coli",
-            "geneCategory": "accessory",
-            "support": {
-              "nCohorts": 1,
-              "nGenes": 1,
-              "totalGenes": 13835,
-              "nDetectedSamples": 341,
-              "healthyPrevPct": 1.83,
-              "ibdPrevPct": 6.21,
-              "crcPrevPct": 7.62
-            },
-            "enrichment": null
-          },
-          {
-            "mspId": "msp_0003",
-            "cohort": "IBD_Elinav_2022",
-            "lineage": "GTDB: Unclassified Bacteria | MetaPhlAn: Escherichia coli",
-            "geneCategory": "accessory",
-            "support": {
-              "nCohorts": 1,
-              "nGenes": 1,
-              "totalGenes": 21828,
-              "nDetectedSamples": 341,
-              "healthyPrevPct": 1.83,
-              "ibdPrevPct": 6.21,
-              "crcPrevPct": 7.62
-            },
-            "enrichment": {
-              "enriched": 25556,
-              "depleted": 846,
-              "neutral": 3145,
-              "enrichedHc": 17799,
-              "depletedHc": 331,
-              "total": 29547,
-              "score": 83.6
-            }
-          },
-          {
-            "mspId": "msp_001",
-            "cohort": "Healthy_MehtaRS_2018",
-            "lineage": "GTDB: Escherichia coli",
-            "geneCategory": "shared_accessory",
-            "support": {
-              "nCohorts": 1,
-              "nGenes": 1,
-              "totalGenes": 7406,
-              "nDetectedSamples": 341,
-              "healthyPrevPct": 1.83,
-              "ibdPrevPct": 6.21,
-              "crcPrevPct": 7.62
-            },
-            "enrichment": null
-          },
-          {
-            "mspId": "msp_001",
-            "cohort": "IBD_PROTECT_2022",
-            "lineage": "GTDB: Escherichia coli",
-            "geneCategory": "accessory",
-            "support": {
-              "nCohorts": 1,
-              "nGenes": 1,
-              "totalGenes": 8107,
-              "nDetectedSamples": 341,
-              "healthyPrevPct": 1.83,
-              "ibdPrevPct": 6.21,
-              "crcPrevPct": 7.62
-            },
-            "enrichment": null
-          },
-          {
-            "mspId": "msp_001",
-            "cohort": "CRC_YachidaS_2019",
-            "lineage": "GTDB: Escherichia | MetaPhlAn: Escherichia coli",
-            "geneCategory": "shared_accessory",
-            "support": {
-              "nCohorts": 1,
-              "nGenes": 1,
-              "totalGenes": 12456,
-              "nDetectedSamples": 341,
-              "healthyPrevPct": 1.83,
-              "ibdPrevPct": 6.21,
-              "crcPrevPct": 7.62
-            },
-            "enrichment": {
-              "enriched": 12484,
-              "depleted": 668,
-              "neutral": 7646,
-              "enrichedHc": 2874,
-              "depletedHc": 26,
-              "total": 20798,
-              "score": 56.8
-            }
-          },
-          {
-            "mspId": "msp_001",
-            "cohort": "CRC_ThomasAM_2022",
-            "lineage": "GTDB: Escherichia coli",
-            "geneCategory": "accessory",
-            "support": {
-              "nCohorts": 1,
-              "nGenes": 1,
-              "totalGenes": 7308,
-              "nDetectedSamples": 341,
-              "healthyPrevPct": 1.83,
-              "ibdPrevPct": 6.21,
-              "crcPrevPct": 7.62
-            },
-            "enrichment": {
-              "enriched": 11712,
-              "depleted": 322,
-              "neutral": 1532,
-              "enrichedHc": 2688,
-              "depletedHc": 39,
-              "total": 13566,
-              "score": 84.0
-            }
-          },
-          {
-            "mspId": "msp_0028",
-            "cohort": "Healthy_HansenLBS_2018",
-            "lineage": "GTDB: Escherichia coli",
-            "geneCategory": "accessory",
-            "support": {
-              "nCohorts": 1,
-              "nGenes": 1,
-              "totalGenes": 5673,
-              "nDetectedSamples": 341,
-              "healthyPrevPct": 1.83,
-              "ibdPrevPct": 6.21,
-              "crcPrevPct": 7.62
-            },
-            "enrichment": null
-          },
-          {
-            "mspId": "msp_004",
-            "cohort": "Healthy_LifeLinesDEEP",
-            "lineage": "GTDB: Escherichia | MetaPhlAn: Escherichia coli",
-            "geneCategory": "accessory",
-            "support": {
-              "nCohorts": 1,
-              "nGenes": 1,
-              "totalGenes": 9414,
-              "nDetectedSamples": 341,
-              "healthyPrevPct": 1.83,
-              "ibdPrevPct": 6.21,
-              "crcPrevPct": 7.62
-            },
-            "enrichment": null
-          },
-          {
-            "mspId": "msp_004",
-            "cohort": "IBD_HMP2",
-            "lineage": "GTDB: Escherichia coli",
-            "geneCategory": "accessory",
-            "support": {
-              "nCohorts": 1,
-              "nGenes": 1,
-              "totalGenes": 9441,
-              "nDetectedSamples": 341,
-              "healthyPrevPct": 1.83,
-              "ibdPrevPct": 6.21,
-              "crcPrevPct": 7.62
-            },
-            "enrichment": {
-              "enriched": 10635,
-              "depleted": 365,
-              "neutral": 2055,
-              "enrichedHc": 1709,
-              "depletedHc": 67,
-              "total": 13055,
-              "score": 78.7
-            }
-          },
-          {
-            "mspId": "msp_006",
-            "cohort": "IBD_LewisJD_2015",
-            "lineage": "GTDB: Escherichia coli",
-            "geneCategory": "accessory",
-            "support": {
-              "nCohorts": 1,
-              "nGenes": 1,
-              "totalGenes": 9310,
-              "nDetectedSamples": 341,
-              "healthyPrevPct": 1.83,
-              "ibdPrevPct": 6.21,
-              "crcPrevPct": 7.62
-            },
-            "enrichment": {
-              "enriched": 12624,
-              "depleted": 414,
-              "neutral": 2772,
-              "enrichedHc": 3874,
-              "depletedHc": 75,
-              "total": 15810,
-              "score": 77.2
-            }
-          },
-          {
-            "mspId": "msp_082",
-            "cohort": "IBD_IjazUZ_2017",
-            "lineage": "GTDB: Escherichia coli | MetaPhlAn: Clostridium clostridioforme",
-            "geneCategory": "core",
-            "support": {
-              "nCohorts": 1,
-              "nGenes": 1,
-              "totalGenes": 1513,
-              "nDetectedSamples": 341,
-              "healthyPrevPct": 1.83,
-              "ibdPrevPct": 6.21,
-              "crcPrevPct": 7.62
-            },
-            "enrichment": {
-              "enriched": 2571,
-              "depleted": 104,
-              "neutral": 264,
-              "enrichedHc": 401,
-              "depletedHc": 2,
-              "total": 2939,
-              "score": 83.9
-            }
-          }
-        ]
-      },
-      "neighborhood": {
-        "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
-        "status": "ok",
-        "familyType": "MCPC",
-        "representativeId": "MGX.MCPC.v2.nh3SSp6xjgLx",
+        "representativeId": "Healthy_PasolliE_2019::::cohort_merged__SRR7658632__k99_2338::1::219::731::+",
         "window": 5,
         "minSupportPct": 10.0,
         "selectedMspId": null,
@@ -745,7 +496,7 @@
     }
   },
   "extraction": {
-    "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+    "searchId": "09fae321-06b4-469b-9de7-97120e01aaa6",
     "status": "done",
     "errorMessage": null,
     "filters": {
@@ -762,6 +513,10 @@
       "N_Healthy_sample": 106.0,
       "N_IBD_sample": 148.0,
       "N_CRC_sample": 48.0,
+      "N_total_sample": 9290,
+      "N_Healthy_total": 5730,
+      "N_IBD_total": 2384,
+      "N_CRC_total": 630,
       "prec_sample": 3.6,
       "prec_Healthy_sample": 1.85,
       "prec_IBD_sample": 6.21,
@@ -854,7 +609,7 @@
   },
   "details": {
     "IBD": {
-      "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+      "searchId": "09fae321-06b4-469b-9de7-97120e01aaa6",
       "prec_data": [
         {
           "disease": "control",
@@ -1191,7 +946,7 @@
       }
     },
     "CRC": {
-      "searchId": "459920a8-2918-43cd-82cc-4bc9c9ce1d56",
+      "searchId": "09fae321-06b4-469b-9de7-97120e01aaa6",
       "prec_data": [
         {
           "disease": "control",

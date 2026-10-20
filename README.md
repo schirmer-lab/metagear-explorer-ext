@@ -40,7 +40,14 @@ reproducibility, run the scripts and compare `output/` against `data/`/`figures/
 |---|---|---|
 | **Figure 2 — narG search & domain pivot** | `scripts/narG/fetch_narG_data.py` → `data/narG/narG_blastn.json`, `narG_domain.json` | `scripts/narG/plot_narG_search.py` → `figures/narG_search_and_pivot.png` |
 | **Figure 3 — narG disease details & pangenome** | `fetch_narG_data.py` + `scripts/narG/fetch_narG_msp.py` → `data/narG/{narG_*,msp_*}.json` | `scripts/narG/plot_narG_details.py` → `figures/narG_details_and_pangenome.png` |
-| **Figure 4 — colibactin two-layered ecology** | `scripts/colibactin/fetch_colibactin_data.py` (BLASTp) → `data/colibactin/*.json` (5 variants + `Combined_All` + `PF08020`) | `scripts/colibactin/plot_colibactin.py` → `figures/colibactin_case_study.png` |
+| **Figure 4 — colibactin two-layered ecology** | `scripts/colibactin/fetch_colibactin_data.py` (BLASTp) → `data/colibactin/*.json` (5 variants + `Combined_All`), then `scripts/colibactin/fetch_colibactin_data.py --domain PF08020 --no-family-details` → `data/colibactin/PF08020.json` | `scripts/colibactin/plot_colibactin.py` → `figures/colibactin_case_study.png` |
+
+The domain search is a second invocation: a default run fetches only the BLASTp
+queries. Pass `--no-family-details` with it. The domain search matches several
+thousand gene and protein families, and the per-family MSP-context and
+neighborhood requests are two per family, which exceeds the API's per-session
+hourly rate limit many times over; the figure reads only the matched-family
+table and the evidence summary, so those requests are not needed to reproduce it.
 
 ## Setup
 
